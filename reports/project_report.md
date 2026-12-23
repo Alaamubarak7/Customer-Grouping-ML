@@ -157,9 +157,6 @@ The technical work is divided into six connected packages with a clear output an
 | ياسمين عماد الدين محمد عطيه | 931260011 | Transaction cleaning (Notebook 02) and data-quality checks | Missing customer IDs, duplicates, cancellations, non-positive rows, and the row counts after each cleaning step |
 | هاجر هاني محمد شكري | 931260012 | Data understanding (Notebook 01), final segment naming/export (Notebook 07), and end-to-end output/reproducibility check | Dataset structure and limitations; how the final labels are assigned and how to verify the saved outputs |
 | هنا محمد الجميل ابو الحسن | 931260013 | K-Means tuning, GridSearchCV, Elbow analysis (Notebook 05), and K-Means cluster profiling (Notebook 06) | Why K=2 was selected; how the primary clusters differ in their original RFM values |
-| محمد اشرف جوده | 931240297 | DBSCAN and Agglomerative comparisons (Notebook 05) | Parameter choices, cluster sizes, Silhouette/DBI results, and why a high score alone did not make DBSCAN the primary model |
-| ماجد ماهر نجيب | 931230224 | GMM component search and probability outputs; Tkinter demo app | BIC/AIC selection, soft membership probabilities, the app flow, and its two manual examples |
-
 The packages are balanced around comparable effort: data understanding is paired with final export and output validation; cleaning includes data-quality checks; RFM creation is paired with preprocessing; and each model package includes tuning or evaluation plus a clear oral explanation. Everyone should still understand the full pipeline and jointly review the report and presentation. Each member should run or review their assigned outputs before presenting that work as their contribution.
 
 ## 12. Conclusion
