@@ -69,7 +69,6 @@ Written deliverables:
 - `reports/gmm_results.md` - GMM model-selection results and nine customer profiles.
 - `output/presentations/Customer_Grouping_Project_GMM_Final.pptx` - ten-slide final presentation.
 - `output/pdf/Customer_Grouping_Report.pdf` - final report PDF with the course cover and assessment tables.
-- `output/pdf/Customer_Grouping_Study_Guide_Full_AR.pdf` - Arabic study guide for the team.
 
 ## Team work split
 
@@ -77,5 +76,4 @@ Written deliverables:
 - **Yasmin:** clean the transaction data and verify each cleaning rule and row count (Notebook 02).
 - **Hager:** understand the dataset (Notebook 01), finalize segment names and exports (Notebook 07), and check end-to-end output reproducibility.
 - **Hana:** tune K-Means with `GridSearchCV`, review the Elbow curve, and profile its clusters (Notebooks 05-06).
-- **Mohamed Ashraf:** compare DBSCAN and Agglomerative settings, cluster sizes, and evaluation metrics (Notebook 05).
-- **Maged:** run the GMM component search, check probability outputs, and demonstrate the Tkinter app.
+
